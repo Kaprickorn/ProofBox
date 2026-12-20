@@ -1,0 +1,46 @@
+# dependencies
+node_modules
+
+# yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# eslint
+.eslintcache
+
+# misc
+.DS_Store
+
+# IDE
+.vscode
+.idea
+
+# cli
+dist
+
+# ProofBox - environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated files
+.next/
+out/
+coverage/
+artifacts/
+cache/
+*.tsbuildinfo
+
+# Local blockchain
+deployments/localhost/
+deployments/hardhat/
+
+# Logs
+*.log
+
